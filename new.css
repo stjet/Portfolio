@@ -212,6 +212,16 @@ footer {
   padding: 0px 5px;
 }
 
+#desc {
+  display: inline-grid;
+}
+
+#desc span {
+  background-color: #003153;
+  grid-area: 1/1;
+  order: random(1, 25, 1);
+}
+
 @media screen and (max-width: 500px) {
   #intro h1 {
     font-size: 4em;
